@@ -1,3 +1,10 @@
+;Hele & Co., St. Mary the Virgin, Ross-on-Wye
+;https://barrittaudio.co.uk/pages/st-mary-the-virgin-ross-on-wye
+;
+;1.1 Added this header and change log
+;    Added coupler and switch to correctly implement 'Swell Unison Off' stop.
+;
+;
 [Organ]
 ChurchName=St. Mary the Virgin, Ross-on-Wye
 ChurchAddress=Church St, Ross-on-Wye, Herefordshire, HR9 5HN
@@ -14,7 +21,7 @@ NumberOfReversiblePistons=0
 NumberOfGenerals=6
 NumberOfDivisionalCouplers=0
 NumberOfPanels=7
-NumberOfSwitches=52
+NumberOfSwitches=53
 NumberOfRanks=75
 DivisionalsStoreIntermanualCouplers=Y
 DivisionalsStoreIntramanualCouplers=Y
@@ -279,6 +286,14 @@ CoupleToSubsequentDownwardIntramanualCouplers=N
 NumberOfKeys=58
 
 [Coupler008]
+Name=Swell Unison Off
+Function=And
+SwitchCount=1
+Switch001=053
+UnisonOff=Y
+NumberOfKeys=58
+
+[Coupler009]
 Name=Swell to Choir
 Function=And
 SwitchCount=1
@@ -293,7 +308,7 @@ CoupleToSubsequentUpwardIntramanualCouplers=N
 CoupleToSubsequentDownwardIntramanualCouplers=N
 NumberOfKeys=58
 
-[Coupler009]
+[Coupler010]
 Name=Choir Octave
 Function=And
 SwitchCount=1
@@ -511,9 +526,10 @@ Stop039=126
 Stop040=127
 Stop041=128
 Stop042=129
-NumberOfCouplers=2
+NumberOfCouplers=3
 Coupler001=006
 Coupler002=007
+Coupler003=008
 NumberOfDivisionals=6
 Divisional001=013
 Divisional002=014
@@ -523,7 +539,7 @@ Divisional005=017
 Divisional006=018
 NumberOfTremulants=1
 Tremulant001=001
-NumberOfSwitches=11
+NumberOfSwitches=12
 Switch001=006
 Switch002=007
 Switch003=028
@@ -535,6 +551,7 @@ Switch008=033
 Switch009=034
 Switch010=035
 Switch011=036
+Switch012=053
 
 [Manual003]
 Name=Choir
@@ -575,8 +592,8 @@ Stop028=157
 Stop029=158
 Stop030=159
 NumberOfCouplers=2
-Coupler001=008
-Coupler002=009
+Coupler001=009
+Coupler002=010
 NumberOfDivisionals=6
 Divisional001=019
 Divisional002=020
@@ -841,6 +858,10 @@ StoreInGeneral=N
 Name=Ch. Tremulant
 DefaultToEngaged=N
 GCState=-1
+
+[Switch053]
+Name=Swell Unison Off
+DefaultToEngaged=N
 
 [Rank001]
 Name=001. Front: Ped. Subbass 32
@@ -42281,7 +42302,7 @@ NumberOfDivisionalCouplers=0
 [Panel000]
 HasPedals=Y
 NumberOfImages=1
-NumberOfGUIElements=90
+NumberOfGUIElements=91
 DispScreenSizeHoriz=3840
 DispScreenSizeVert=2160
 DispDrawstopBackgroundImageNum=1
@@ -43517,12 +43538,22 @@ ImageOff=..\OrganInstallationPackages\002936\Images\Console\Stops\Choir-Tremulan
 MouseRadius=0
 TextBreakWidth=0
 
+[Panel000Element091]
+Type=Switch
+Switch=053
+PositionX=78
+PositionY=420
+ImageOn=..\OrganInstallationPackages\002936\Images\Console\Stops\Swell-Unison-On.png
+ImageOff=..\OrganInstallationPackages\002936\Images\Console\Stops\Swell-Unison-Off.png
+MouseRadius=0
+TextBreakWidth=0
+
 
 [Panel001]
 Name=Left Jamb
 HasPedals=N
 NumberOfImages=1
-NumberOfGUIElements=24
+NumberOfGUIElements=25
 DispScreenSizeHoriz=3840
 DispScreenSizeVert=2160
 DispDrawstopBackgroundImageNum=1
@@ -43789,6 +43820,16 @@ PositionX=1184
 PositionY=1379
 ImageOn=..\OrganInstallationPackages\002936\Images\Left+Right Jamb Stops\Swell-Trem-On.png
 ImageOff=..\OrganInstallationPackages\002936\Images\Left+Right Jamb Stops\Swell-Trem-Off.png
+MouseRadius=0
+TextBreakWidth=0
+
+[Panel001Element025]
+Type=Switch
+Switch=053
+PositionX=754
+PositionY=1372
+ImageOn=..\OrganInstallationPackages\002936\Images\Left+Right Jamb Stops\Swell-Unison-On.png
+ImageOff=..\OrganInstallationPackages\002936\Images\Left+Right Jamb Stops\Swell-Unison-Off.png
 MouseRadius=0
 TextBreakWidth=0
 
@@ -44072,7 +44113,7 @@ TextBreakWidth=0
 Name=Simple Jamb
 HasPedals=N
 NumberOfImages=1
-NumberOfGUIElements=46
+NumberOfGUIElements=47
 DispScreenSizeHoriz=3840
 DispScreenSizeVert=2160
 DispDrawstopBackgroundImageNum=1
@@ -44590,6 +44631,14 @@ ImageOff=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\C
 MouseRadius=0
 TextBreakWidth=0
 
+[Panel003Element047]
+Type=Switch
+Switch=053
+PositionX=2308
+PositionY=1846
+ImageOn=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\Swell-Unison-On.png
+ImageOff=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\Swell-Unison-Off.png
+
 
 [Panel004]
 Name=Audio Levels
@@ -44738,7 +44787,7 @@ Width=3840
 Name=Simple Jamb - Left
 HasPedals=N
 NumberOfImages=1
-NumberOfGUIElements=25
+NumberOfGUIElements=26
 DispScreenSizeHoriz=1542
 DispScreenSizeVert=2375
 DispDrawstopBackgroundImageNum=1
@@ -44802,7 +44851,7 @@ TextBreakWidth=0
 Type=Switch
 Switch=006
 PositionX=10
-PositionY=1901
+PositionY=2059
 ImageOn=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\Swell-Octave-On.png
 ImageOff=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\Swell-Octave-Off.png
 MouseRadius=0
@@ -45029,6 +45078,16 @@ PositionX=10
 PositionY=1585
 ImageOn=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\Swell-Trem-On.png
 ImageOff=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\Swell-Trem-Off.png
+MouseRadius=0
+TextBreakWidth=0
+
+[Panel006Element026]
+Type=Switch
+Switch=053
+PositionX=10
+PositionY=1901
+ImageOn=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\Swell-Unison-On.png
+ImageOff=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\Swell-Unison-Off.png
 MouseRadius=0
 TextBreakWidth=0
 
