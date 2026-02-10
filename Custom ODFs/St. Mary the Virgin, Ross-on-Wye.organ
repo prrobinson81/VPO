@@ -3,6 +3,7 @@
 ;
 ;1.1 Added this header and change log
 ;    Added coupler and switch to correctly implement 'Swell Unison Off' stop.
+;1.2 Implemented 'Pedal compositions to Great Pistons' (Divisional Coupler linking Pedal pistons to Great pistons)
 ;
 ;
 [Organ]
@@ -19,9 +20,9 @@ NumberOfTremulants=1
 NumberOfWindchestGroups=18
 NumberOfReversiblePistons=0
 NumberOfGenerals=6
-NumberOfDivisionalCouplers=0
+NumberOfDivisionalCouplers=1
 NumberOfPanels=7
-NumberOfSwitches=53
+NumberOfSwitches=54
 NumberOfRanks=75
 DivisionalsStoreIntermanualCouplers=Y
 DivisionalsStoreIntramanualCouplers=Y
@@ -322,6 +323,18 @@ CoupleToSubsequentDownwardIntermanualCouplers=N
 CoupleToSubsequentUpwardIntramanualCouplers=N
 CoupleToSubsequentDownwardIntramanualCouplers=N
 NumberOfKeys=58
+
+[DivisionalCoupler001]
+Name=Pedal compositions to Great
+Function=And
+SwitchCount=1
+Switch001=054
+StoreInDivisional=N
+StoreInGeneral=N
+BiDirectionalCoupling=N
+NumberOfManuals=2
+Manual001=001
+Manual002=000
 
 [Manual000]
 Name=Pedal
@@ -862,6 +875,13 @@ GCState=-1
 [Switch053]
 Name=Swell Unison Off
 DefaultToEngaged=N
+
+[Switch054]
+Name=Pd Comp to Gt
+DefaultToEngaged=N
+GCState=-1
+StoreInDivisional=N
+StoreInGeneral=N
 
 [Rank001]
 Name=001. Front: Ped. Subbass 32
@@ -42302,7 +42322,7 @@ NumberOfDivisionalCouplers=0
 [Panel000]
 HasPedals=Y
 NumberOfImages=1
-NumberOfGUIElements=91
+NumberOfGUIElements=92
 DispScreenSizeHoriz=3840
 DispScreenSizeVert=2160
 DispDrawstopBackgroundImageNum=1
@@ -43545,6 +43565,16 @@ PositionX=78
 PositionY=420
 ImageOn=..\OrganInstallationPackages\002936\Images\Console\Stops\Swell-Unison-On.png
 ImageOff=..\OrganInstallationPackages\002936\Images\Console\Stops\Swell-Unison-Off.png
+MouseRadius=0
+TextBreakWidth=0
+
+[Panel000Element092]
+Type=Switch
+Switch=054
+PositionX=599
+PositionY=174
+ImageOn=..\OrganInstallationPackages\002936\Images\Console\Stops\Combs-On.png
+ImageOff=..\OrganInstallationPackages\002936\Images\Console\Stops\Combs-Off.png
 MouseRadius=0
 TextBreakWidth=0
 
