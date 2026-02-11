@@ -1,9 +1,10 @@
 ;Hele & Co., St. Mary the Virgin, Ross-on-Wye
 ;https://barrittaudio.co.uk/pages/st-mary-the-virgin-ross-on-wye
 ;
-;1.1 Added this header and change log
-;    Added coupler and switch to correctly implement 'Swell Unison Off' stop.
-;1.2 Implemented 'Pedal compositions to Great Pistons' (Divisional Coupler linking Pedal pistons to Great pistons)
+;1.1   Added this header and change log
+;      Added coupler and switch to correctly implement 'Swell Unison Off' stop.
+;1.2   Implemented 'Pedal compositions to Great Pistons' (Divisional Coupler linking Pedal pistons to Great pistons)
+;1.2.1 Added the new divisional coupler to the Left, Simple, and Simple - Right panels.
 ;
 ;
 [Organ]
@@ -43583,7 +43584,7 @@ TextBreakWidth=0
 Name=Left Jamb
 HasPedals=N
 NumberOfImages=1
-NumberOfGUIElements=25
+NumberOfGUIElements=26
 DispScreenSizeHoriz=3840
 DispScreenSizeVert=2160
 DispDrawstopBackgroundImageNum=1
@@ -43860,6 +43861,16 @@ PositionX=754
 PositionY=1372
 ImageOn=..\OrganInstallationPackages\002936\Images\Left+Right Jamb Stops\Swell-Unison-On.png
 ImageOff=..\OrganInstallationPackages\002936\Images\Left+Right Jamb Stops\Swell-Unison-Off.png
+MouseRadius=0
+TextBreakWidth=0
+
+[Panel001Element026]
+Type=Switch
+Switch=054
+PositionX=312
+PositionY=439
+ImageOn=..\OrganInstallationPackages\002936\Images\Left+Right Jamb Stops\Combs-On.png
+ImageOff=..\OrganInstallationPackages\002936\Images\Left+Right Jamb Stops\Combs-Off.png
 MouseRadius=0
 TextBreakWidth=0
 
@@ -44143,7 +44154,7 @@ TextBreakWidth=0
 Name=Simple Jamb
 HasPedals=N
 NumberOfImages=1
-NumberOfGUIElements=47
+NumberOfGUIElements=48
 DispScreenSizeHoriz=3840
 DispScreenSizeVert=2160
 DispDrawstopBackgroundImageNum=1
@@ -44669,6 +44680,14 @@ PositionY=1846
 ImageOn=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\Swell-Unison-On.png
 ImageOff=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\Swell-Unison-Off.png
 
+[Panel003Element048]
+Type=Switch
+Switch=054
+PositionX=3074
+PositionY=316
+ImageOn=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\GTPEDCOMB-On.png
+ImageOff=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\GTPEDCOMB-Off.png
+
 
 [Panel004]
 Name=Audio Levels
@@ -45126,7 +45145,7 @@ TextBreakWidth=0
 Name=Simple Jamb - Right
 HasPedals=N
 NumberOfImages=1
-NumberOfGUIElements=21
+NumberOfGUIElements=22
 DispScreenSizeHoriz=1542
 DispScreenSizeVert=2375
 DispDrawstopBackgroundImageNum=1
@@ -45330,7 +45349,7 @@ TextBreakWidth=0
 Type=Enclosure
 Enclosure=005
 PositionX=10
-PositionY=2160
+PositionY=2217
 BitmapCount=16
 Bitmap001=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Expression\Basset Horn\0.png
 Bitmap002=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Expression\Basset Horn\1.png
@@ -45377,6 +45396,16 @@ PositionX=10
 PositionY=1585
 ImageOn=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\Choir-Tremulant-On.png
 ImageOff=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\Choir-Tremulant-Off.png
+MouseRadius=0
+TextBreakWidth=0
+
+[Panel007Element022]
+Type=Switch
+Switch=054
+PositionX=776
+PositionY=2217
+ImageOn=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\GTPEDCOMB-On.png
+ImageOff=..\OrganInstallationPackages\002936\Images\Simple Jamb\Standard\Stops\GTPEDCOMB-Off.png
 MouseRadius=0
 TextBreakWidth=0
 
