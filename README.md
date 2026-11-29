@@ -9,8 +9,7 @@ The project is built around the <a href="https://github.com/GrandOrgue/grandorgu
   * The VPO host is a Mac Mini (M4, 16GB RAM) so touch support is provided by the <a href="https://v1license.touch-base.com/download">Touch-Base UPDD Driver</a>.
 * The pedalboard is a full 30-note concave radiating standards-compliant pedalboard, which has been MIDI-fied by me using another Teensy 4.1 with reed switches providing the inputs. The magnets to actuate the reed switches are mounted on screws under the end of each pedal, meaning the pedalboard is 'all inclusive' (i.e. there's no separate back plate which contains the reed switches).
 * The VPO used is 'St. Mary the Virgin, Ross-on-Wye' from <a href="https://barrittaudio.co.uk/pages/st-mary-the-virgin-ross-on-wye">Barritt Audio</a>. 
-  * NB - This is a Hauptwerk organ, but I have created a GrandOrgue ODF with permission from Ivan Barritt.
-  * I've used the 1.4 release with some <a href="./Custom ODFs/Cheltenham full.1.4.organ">custom changes</a>:
+  * NB - This is a Hauptwerk organ, but I have created a GrandOrgue ODF with permission from Ivan Barritt, with some <a href="./Custom ODFs/St. Mary the Virgin, Ross-on-Wye.organ">custom changes</a>:
     * replicated the Simple Jamb into Simple-Left and Simple-Right jambs for use with portrait-orientated (touch) screens.
 
 It's a work in progress, and things will likely change as the project develops over time.  For instance I'd love to add a 3<sup>rd</sup> manual to the console.
